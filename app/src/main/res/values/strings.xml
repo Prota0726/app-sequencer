@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">App 定時啟動器</string>
+    <string name="dns_accessibility_description">僅在你啟用 DNS 自動匯出後，於流程完成時操作 RethinkDNS 備份及系統存檔畫面。需要解鎖手機，備份會短暫重啟 VPN；只上傳指定區間的 DNS 欄位，不上傳完整備份或其他 App 畫面。可隨時按浮動停止按鈕或在啟動器中關閉功能。</string>
+</resources>
